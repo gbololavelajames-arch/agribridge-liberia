@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#123B2A"/>
+  <circle cx="256" cy="256" r="204" stroke="#1E5B42" stroke-width="4"/>
+  <!-- Outer Botanical Leaves -->
+  <path d="M256 368C204 344 132 292 118 206C184 214 232 256 256 320Z" fill="#16834B"/>
+  <path d="M256 368C308 344 380 292 394 206C328 214 280 256 256 320Z" fill="#16834B"/>
+  <!-- Upper Flower Petals -->
+  <path d="M256 286C220 232 214 148 256 96C298 148 292 232 256 286Z" fill="#E5AD42"/>
+  <path d="M242 298C184 268 138 202 154 134C208 158 238 220 242 298Z" fill="#F8F7F0" fill-opacity="0.92"/>
+  <path d="M270 298C328 268 374 202 358 134C304 158 274 220 270 298Z" fill="#F8F7F0" fill-opacity="0.92"/>
+  <!-- Bridge Arch & Horizon -->
+  <path d="M98 352C168 310 344 310 414 352" stroke="#E5AD42" stroke-width="20" stroke-linecap="round"/>
+  <path d="M126 392H386" stroke="#F8F7F0" stroke-width="14" stroke-linecap="round" stroke-opacity="0.88"/>
+  <circle cx="256" cy="236" r="18" fill="#123B2A" stroke="#E5AD42" stroke-width="8"/>
+</svg>

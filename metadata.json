@@ -1,0 +1,6 @@
+{
+  "name": "AgriBridge Liberia",
+  "description": "From Our Farms to Every Market. Agricultural marketplace, supply chain, and cooperative management ecosystem across all 15 Liberian counties.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
